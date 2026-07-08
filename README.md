@@ -28,15 +28,21 @@ SmartCV Analyzer helps candidates understand how applicant tracking systems may 
 
 ## Screenshots
 
-Screenshot placeholders live in `assets/screenshots/`. Replace them with real product screenshots before a tagged release.
+| Intro | Sign In | Sign Up |
+| --- | --- | --- |
+| ![Intro](assets/screenshots/intro.jpeg) | ![Sign In](assets/screenshots/sign%20in.jpeg) | ![Sign Up](assets/screenshots/sign%20up.jpeg) |
 
-| Home | Analysis | Dashboard | History |
-| --- | --- | --- | --- |
-| ![Home](assets/screenshots/home.png) | ![Analysis](assets/screenshots/analysis.png) | ![Dashboard](assets/screenshots/dashboard.png) | ![History](assets/screenshots/history.png) |
+| Home | Upload | ATS Analysis |
+| --- | --- | --- |
+| ![Home](assets/screenshots/Home.jpeg) | ![Upload](assets/screenshots/upload.jpeg) | ![Analysis](assets/screenshots/analysis.jpeg) |
 
-## Demo
+| Suggestions | Job Match | Results |
+| --- | --- | --- |
+| ![Suggestions](assets/screenshots/suggestions.jpeg) | ![Job Match](assets/screenshots/job%20match.jpeg) | ![Results](assets/screenshots/results.jpeg) |
 
-A hosted demo and walkthrough video will be added in a future release.
+| Cover Letter | History | Profile |
+| --- | --- | --- |
+| ![Cover Letter](assets/screenshots/cover%20leter.jpeg) | ![History](assets/screenshots/history.jpeg) | ![Profile](assets/screenshots/profile.jpeg) |
 
 ## Architecture
 
