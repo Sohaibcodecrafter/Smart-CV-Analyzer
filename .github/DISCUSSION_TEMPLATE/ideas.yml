@@ -1,0 +1,20 @@
+title: Ideas and questions
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: "Share ideas, setup questions, roadmap suggestions, and architecture discussions here."
+  - type: textarea
+    id: topic
+    attributes:
+      label: Topic
+      description: What would you like to discuss?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Add details, examples, screenshots, or links.
+    validations:
+      required: false

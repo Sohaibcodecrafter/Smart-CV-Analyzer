@@ -1,0 +1,15 @@
+- name: good first issue
+  color: "7057ff"
+  description: Friendly issues for first-time contributors
+- name: bug
+  color: "d73a4a"
+  description: Something is not working
+- name: enhancement
+  color: "a2eeef"
+  description: New feature or improvement
+- name: documentation
+  color: "0075ca"
+  description: Documentation changes
+- name: question
+  color: "d876e3"
+  description: Further information is requested
